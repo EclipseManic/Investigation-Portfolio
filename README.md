@@ -1,8 +1,29 @@
-# SOC Investigation Portfolio
+<div align="center">
+  <img src="https://img.shields.io/badge/cases-7-informational?style=for-the-badge" alt="7 investigations"/>
+  <img src="https://img.shields.io/badge/evidence-PCAP%20%C2%B7%20Windows%20logs%20%C2%B7%20host%20artefacts-4B5563?style=for-the-badge" alt="PCAP, Windows logs and host artefacts"/>
+  <img src="https://img.shields.io/badge/ATT%26CK-mapped-critical?style=for-the-badge&amp;logo=mitre&amp;logoColor=white" alt="MITRE ATT&amp;CK"/>
+  <br/>
+  <img src="https://img.shields.io/badge/license-CC--BY--4.0-lightgrey?style=for-the-badge" alt="CC BY 4.0"/>
+  <img src="https://img.shields.io/badge/level-Tier%201%20%2F%202-blue?style=for-the-badge" alt="Tier 1 and Tier 2"/>
+</div>
 
-Seven end-to-end SOC investigations written as incident reports: what the telemetry showed, what I pivoted on, what the evidence supported, and what it could not prove.
+<br/>
 
-Each case is a self-contained report built from packet captures, Windows event logs and host artefacts, following the same triage → pivot → timeline → IOCs → ATT&CK → report workflow a Tier-1/Tier-2 analyst runs.
+<div align="center">
+  <h1>🔎 SOC Investigation Portfolio</h1>
+  <p><strong>Seven end-to-end SOC investigations, written the way an analyst actually works.</strong><br/>
+  Triage → pivot → timeline → IOCs → ATT&amp;CK → report, with the evidence and the limits stated.</p>
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="33%"><b>📄 7 reports</b><br/><sub>One folder, one <code>report.md</code></sub></td>
+<td align="center" width="33%"><b>🧭 7 scenarios</b><br/><sub>Phishing, AD, web, Linux, OSINT</sub></td>
+<td align="center" width="33%"><b>⚔️ ATT&amp;CK mapped</b><br/><sub>Techniques tied to evidence</sub></td>
+</tr>
+</table>
+
+---
 
 ## Start here
 
